@@ -20,7 +20,6 @@ android/.idea/
 *.jks
 
 # Editors and tools
-.claude/
 .vs/
 .vscode/
 *.log
